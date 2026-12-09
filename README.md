@@ -15,7 +15,18 @@
       <br /><br />
       <p align="center">
         <sub>
-          !TEXT!
+          <p align="center">
+𑣲ᢉˢʰᵉ/ⁱᵗ𐭩
+</p>
+
+<p align="center">
+  ᵇᵘᵗᶜʰ .ᐟ
+  
+</p>
+<p align="center">
+"ᴮʸ ʸᵒᵘ. ᴬ ʳᵃʳᵉ ᵍⁱᶠᵗ ᴵ'ᵛᵉ ᵍⁱᵛᵉⁿ ʸᵒᵘ. ᴮᵘᵗ ʸᵒᵘ ᵈⁱᵈⁿ'ᵗ ʷᵃⁿᵗ ⁱᵗ."
+  
+</p>
         </sub>
       </p>
       <br />
@@ -26,7 +37,7 @@
         <a href="https://your-strawpage-link-here.com">
           <img alt="STRAWPAGE" src="https://img.shields.io/badge/STRAWPAGE-42321f?style=flat-square" />
         </a>
-        <a href="https://your-atabook-link-here.com">
+        <a href="https://comfyclothes.atabook.org/">
           <img alt="ATABOOK" src="https://img.shields.io/badge/ATABOOK-ecc9bc?style=flat-square" />
         </a>
       </p>
@@ -35,7 +46,6 @@
 </table>
 
 <br /><br />
-
 <p align="center">
   <img alt="BOTTOM GRAPHIC" width="250" src="https://github.com/user-attachments/assets/3405fca7-22a8-41ee-a192-96253755ae2b" />
 </p>
