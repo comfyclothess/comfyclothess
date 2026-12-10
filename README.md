@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td align="center" width="46%">
-      <img alt="GRAPHIC" width="90%" src="https://github.com/user-attachments/assets/92954260-566b-46b6-b85c-ebeeb533d8ef" />
+     <img alt="GRAPHIC" width="90%" src="https://github.com/user-attachments/assets/f26e4ad9-79d8-41c6-af62-333bd1d650ee" />
     </td>
     <td align="center" width="8%">
       <img alt="DIVIDER" height="900" src="https://github.com/user-attachments/assets/a4b31a89-1ef4-42ee-95a8-ebaeb6086274" />
