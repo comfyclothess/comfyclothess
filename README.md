@@ -34,7 +34,7 @@
         <a href="https://pronouns.cc/@comfyclothes">
           <img alt="PRONOUNS" src="https://img.shields.io/badge/PRONOUNS-599b9d?style=flat-square" />
         </a>
-        <a href="https://your-strawpage-link-here.com](https://comfyclothes.straw.page">
+        <a href="https://comfyclothes.straw.page">
           <img alt="STRAWPAGE" src="https://img.shields.io/badge/STRAWPAGE-42321f?style=flat-square" />
         </a>
         <a href="https://comfyclothes.atabook.org/">
